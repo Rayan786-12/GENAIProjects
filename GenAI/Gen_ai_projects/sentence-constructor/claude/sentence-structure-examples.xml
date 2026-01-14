@@ -1,0 +1,51 @@
+<sentence_structure_examples>
+  <example>
+    <english>Did you see the raven this morning?</english>
+    <structure>[Time] [Object] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>They were looking at our garden.</english>
+    <structure>[Subject] [Possessor] [Location] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>Did you finish the homework?</english>
+    <structure>[Object] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>I bought a new book yesterday.</english>
+    <structure>[Time] [Adjective] [Object] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>The cat is sleeping on the sofa.</english>
+    <structure>[Location] [Subject] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>We will meet at the station tomorrow.</english>
+    <structure>[Time] [Location] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>Did she call you last night?</english>
+    <structure>[Time] [Object] [Subject] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>He wants to study Japanese.</english>
+    <structure>[Subject] [Object] [Verb] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>I often drink coffee in the morning.</english>
+    <structure>[Time] [Adverb] [Object] [Verb]</structure>
+  </example>
+  
+  <example>
+    <english>The kids were playing in the park.</english>
+    <structure>[Location] [Subject] [Verb]</structure>
+  </example>
+</sentence_structure_examples>

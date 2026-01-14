@@ -1,0 +1,5 @@
+# Flask Best Practices for Junior Developers
+
+- Always use app.config['SECRET_KEY'] for securing sessions. Never commit your secret key to source control; load it from an environment variable or a safe location.
+- Never run Flask with debug=True in production. Only use debug mode during development to avoid exposing server details.
+- Validate and sanitize all user input received by your routes using Flask-WTF, WTForms, or manual checks before processing or storing.
